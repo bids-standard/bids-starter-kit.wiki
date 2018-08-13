@@ -1,4 +1,4 @@
-Is your data type not covered in the current BIDS specification?
+**Is your data type not covered in the current BIDS specification?**
 
 BIDS extensions extend the BIDS specification to new data types. A list of extensions can be found on the main [BIDS webpage](http://bids.neuroimaging.io/)
 
