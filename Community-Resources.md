@@ -26,6 +26,6 @@
 ## Other
 
 [Graphical Representation of BIDS](https://drive.google.com/drive/folders/1xlfeAFpp8iOH12bXONfD9OsRGLFFSLD-) - work in progress, viewable with draw.io (a Google Drive extension)
-[Updated version](https://cogneuro.net/bids) - viewable with draw.io (a Google Drive extension)
-https://cogneuro.net/bids/
+
+[Updated version](https://cogneuro.net/bids)
 > Brainhack NYC 2018, NY USA - N Markowitz, C Benjamin (2018)
