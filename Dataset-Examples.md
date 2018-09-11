@@ -1,11 +1,13 @@
-## BIDS sourcedata (pre-BIDS) and rawdata (BIDS compliant)
-sourcedata:
-* Brainhack Western 2018 raw dataset: [ds001](https://drive.google.com/drive/folders/15GiGHqit0gFFblOUuL2hSoWEJVw6q1M5)
-rawdata:
-* Brainhack Western 2018 dataset: [ds001_BIDS](https://drive.google.com/drive/folders/1A3TbarHbtXqx7FfW0UbWWuY1GflF3630)
+## BIDS data 
 
-## BIDS compliant
-* Empty raw data files: [INCF BIDS examples](https://github.com/INCF/BIDS-examples)
+Here are some links to BIDS compliant data, sourcedata (pre-BIDS) are sometimes also available:
+
+Brainhack Western 2018 dataset:
+* **sourcedata**: [ds001 (https://drive.google.com/drive/folders/15GiGHqit0gFFblOUuL2hSoWEJVw6q1M5)
+* **rawdata**: [ds001_BIDS](https://drive.google.com/drive/folders/1A3TbarHbtXqx7FfW0UbWWuY1GflF3630)
+
+BIDS examples with empty raw data files:
+* **rawdata**: [INCF BIDS examples](https://github.com/INCF/BIDS-examples)
 
 
 ## Other Non-BIDS data
