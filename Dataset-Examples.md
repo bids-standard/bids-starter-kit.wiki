@@ -1,6 +1,6 @@
 ## BIDS data 
 
-Here are some links to BIDS compliant data. Sourcedata (pre-BIDS) are sometimes also available, these can be used to help see how source data are converted to BIDS.
+Here are some links to BIDS compliant data. Sourcedata (pre-BIDS) are sometimes also available, these can be used to just see (or to build tutorials) of how source data are converted to BIDS.
 
 **Brainhack Western 2018 dataset**
 * sourcedata: [ds001](https://drive.google.com/drive/folders/15GiGHqit0gFFblOUuL2hSoWEJVw6q1M5)
