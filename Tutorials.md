@@ -10,3 +10,11 @@
 <br>
 
 ### [Part 2a: HeuDiConv Walkthrough](http://reproducibility.stanford.edu/bids-tutorial-series-part-2a/)
+
+## Video tutorials
+
+### ["DICOM to BIDS conversion" by "math et al"](https://www.youtube.com/watch?v=pAv9WuyyF3g)
+
+<br>
+
+### ["Heudiconv Example" by James Kent](https://www.youtube.com/watch?v=O1kZAuR7E00)
