@@ -1,10 +1,11 @@
-### [Home](https://github.com/INCF/bids-starter-kit/wiki)
+### [Home](https://github.com/bids-standard/bids-starter-kit/wiki)
 ### [The BIDS Folder Hierarchy](The-BIDS-folder-hierarchy)
 A guide to the different files and how they are organised in the BIDS directory structure
 ### [Tutorials](Tutorials)
 ### [Metadata File Formats](Metadata-file-formats)
 ### [Dataset Examples](dataset-examples)
 Links to BIDS compliant datasets with some sourcedata
+### [EEG Formatting Examples](EEG-Formatting-Examples)
 ### [BIDS Validator Info](bids-validator-info)
 ### [BIDS Apps Help](BIDS-Apps-Help)
 Helpful links and a FAQ about BIDS Apps
