@@ -1,6 +1,6 @@
 Metadata are stored in .json and .tsv files. These files are language-agnostic, meaning you
 can work with them in, e.g., Python, Matlab, or R. This page covers common ways to read/write
-these files in common languages for neuroscience analysis.
+these files in common languages for neuroscience analysis. Template examples for creating these can be found in the [Matlab code templates](https://github.com/bids-standard/bids-starter-kit/tree/master/matlabCode) and [Python code templates](https://github.com/bids-standard/bids-starter-kit/tree/master/pythonCode)
 
 # JSON Files
 JSON files are text files that take the following structure:
