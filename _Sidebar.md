@@ -1,7 +1,10 @@
 ### [Home](https://github.com/bids-standard/bids-starter-kit/wiki)
+### [Frequently Asked Questions](FAQ)
+A good place to get started
 ### [The BIDS Folder Hierarchy](The-BIDS-folder-hierarchy)
 A guide to the different files and how they are organised in the BIDS directory structure
 ### [Tutorials](Tutorials)
+Links to detailed tutorials to help you get started with BIDS
 ### [Metadata File Formats](Metadata-file-formats)
 About JSON and TSV files and creating/reading them
 ### [Dataset Examples](dataset-examples)
