@@ -10,7 +10,9 @@
 This is a community edited source of information and collection of links to help you get started with BIDS.
 Some resources include a description of BIDS-compatible folder structures, a glossary to help with some of the technical terms, and some tips and tricks to get you started. 
 
-The various pages in this wiki can be found in the sidebar to your right 👉 
+The various pages in this wiki can be found by clicking "pages" at the top right side of this screen 👉 
+
+We also have a list of the most common places to start in the sidebar (also on the right 👉)
 
 <br>
 
