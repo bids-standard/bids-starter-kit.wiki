@@ -1,6 +1,6 @@
 ### [Home](https://github.com/bids-standard/bids-starter-kit/wiki)
 ### [Frequently Asked Questions](FAQ)
-A good place to get started
+### [Glossary](Glossary)
 ### [The BIDS Folder Hierarchy](The-BIDS-folder-hierarchy)
 A guide to the different files and how they are organised in the BIDS directory structure
 ### [Tutorials](Tutorials)
@@ -14,7 +14,6 @@ Links to BIDS compliant datasets with some sourcedata
 ### [BIDS Apps Help](BIDS-Apps-Help)
 Helpful links and a FAQ about BIDS Apps
 ### [BIDS Extensions](BIDS-Extentions)
-### [Glossary](Glossary)
 ### [Publications](Publications)
 ### [Community Resources](community-resources)
 A collection of resources from the community including slideshows / presentations / graphics / etc.
