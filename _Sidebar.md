@@ -3,6 +3,7 @@
 A guide to the different files and how they are organised in the BIDS directory structure
 ### [Tutorials](Tutorials)
 ### [Metadata File Formats](Metadata-file-formats)
+About JSON and TSV files and creating/reading them
 ### [Dataset Examples](dataset-examples)
 Links to BIDS compliant datasets with some sourcedata
 ### [EEG Formatting Examples](EEG-Formatting-Examples)
