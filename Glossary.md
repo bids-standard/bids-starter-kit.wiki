@@ -52,6 +52,7 @@ We aren't covering all words associated with brain imaging (that might be rather
 
 #### J
 * **JSON**: A JSON file can be thought of as a form or as a list of name-value pairs. Example: {"firstName": "John", "lastName": "Smith"}.
+  * You can find more information about `json` files in the [Metadata file formats](https://github.com/bids-standard/bids-starter-kit/wiki/Metadata-file-formats) wiki page.
 
 #### K
 
@@ -86,6 +87,7 @@ We aren't covering all words associated with brain imaging (that might be rather
 
 #### T
 * **tsv**: tsv stands for **t**ab **s**eparated **v**alues. A .tsv file contains a table (like a simple excel spreadsheet) containing text. Table values are separated by tabs.
+  * You can find more information about `tsv` files in the [Metadata file formats](https://github.com/bids-standard/bids-starter-kit/wiki/Metadata-file-formats) wiki page.
 
 #### U
 
