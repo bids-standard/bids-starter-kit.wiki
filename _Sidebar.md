@@ -16,8 +16,6 @@
 **[Dataset Examples](dataset-examples)**
 *Links to BIDS compliant datasets with some sourcedata*
 
-**[EEG Formatting Examples](EEG-Formatting-Examples)**
-
 **[BIDS Validator Info](bids-validator-info)**
 
 **[BIDS Apps Help](BIDS-Apps-Help)**
