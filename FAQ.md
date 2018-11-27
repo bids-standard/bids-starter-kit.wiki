@@ -23,7 +23,7 @@ You can find more information about `json` (and `tsv`) files in the [Metadata-fi
 ### What does [this word] mean?
 
 We're building a glossary to de-jargonise some of the terms you need to know to work with data in BIDS format. Check it out at [https://github.com/bids-standard/bids-starter-kit/wiki/Glossary](https://github.com/bids-standard/bids-starter-kit/wiki/Glossary).
-How to format Hardware and Software filter fields in a .json?
+
 # EEG specific questions
 
 ### How to format Hardware and Software filter fields in a .json?
