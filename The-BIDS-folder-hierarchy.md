@@ -164,6 +164,7 @@ Here's a list of these folders:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.bvec`
    * Metadata:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.json`
+
 ## Wrapping up
 Note that this is only a single example. For a much more complete list of BIDS example
 data structures, see the [BIDS examples repository](https://github.com/INCF/BIDS-examples).
