@@ -85,6 +85,10 @@ ds001
 └── task-balloonanalogrisktask_bold.json
 ```
 
+# BIDS: source, rawdata, derivatives
+If you are unclear how you can organize your BIDS dataset (named `rawdata`) in relation the data that it was built from (named 'sourcedata`) and in relation to the preprocessed that came from it (named `derivatives`) maybe this figure can help.
+
+![BIDS rawdata, sourcedata, derivatives](https://drive.google.com/file/d/19fPIg-QHgfFeAoENFYj5BxPyK78TI8Sv/view)
 
 # Creating a BIDS folder hierarchy
 Next we'll step through a sample process one might follow when creating a BIDS hierarchy for a new dataset.
