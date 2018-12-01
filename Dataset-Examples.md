@@ -7,7 +7,7 @@ Here are some links to BIDS compliant data. Sourcedata (pre-BIDS) are sometimes 
 * rawdata: [ds001_BIDS](https://drive.google.com/drive/folders/1A3TbarHbtXqx7FfW0UbWWuY1GflF3630)
 
 **BIDS examples with empty raw data files**
-* rawdata: [INCF BIDS examples](https://github.com/INCF/BIDS-examples)
+* rawdata: [BIDS examples](https://github.com/bids-standard/bids-examples)
 
 
 ## Other Non-BIDS data
