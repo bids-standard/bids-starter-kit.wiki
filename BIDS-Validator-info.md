@@ -8,7 +8,7 @@ Please note that the web app is entirely browser(not server) based. As such, the
 
 ## How to use
 
-1) The BIDS Validator can be found at https://incf.github.io/bids-validator/#
+1) The BIDS Validator can be found at http://bids-standard.github.io/bids-validator/#
 
 ![home](https://i.imgur.com/YD38eTE.png)
 
