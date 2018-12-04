@@ -24,6 +24,8 @@
 
 [MATLAB code for MEG-BIDS](https://github.com/lorenzomagazzini/mat-meg-bids)
 
+[bids-matlab](https://github.com/bids-standard/bids-matlab) -functions that allow you to crawl through your BIDS dataset and get info about it.
+
 <br>
 
 ## SPM
