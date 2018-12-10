@@ -85,11 +85,6 @@ ds001
 └── task-balloonanalogrisktask_bold.json
 ```
 
-# BIDS: source, rawdata, derivatives
-If you are unclear how you can organize your BIDS dataset (named `rawdata`) in relation the data that it was built from (named `sourcedata`) and in relation to the preprocessed that came from it (named `derivatives`) maybe the example figure below can help.
-
-![BIDS rawdata, sourcedata, derivatives](https://user-images.githubusercontent.com/6961185/47993749-9a484300-e0f0-11e8-8385-924e06b97e96.png)
-
 # Creating a BIDS folder hierarchy
 Next we'll step through a sample process one might follow when creating a BIDS hierarchy for a new dataset.
 
@@ -109,6 +104,8 @@ Next we'll populate the first subject's folder with acquisition folders. We'll h
 per data modality. We'll include a number of different modalities to describe
 their associated metadata below, though most likely you won't have all of these for a
 single subject (if you do, please make sure to open-source your data ;-) ).
+
+**NOTE: all run- and echo- labels must only contain integers**
 
 Here's a list of these folders:
 
@@ -164,6 +161,11 @@ Here's a list of these folders:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.bvec`
    * Metadata:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.json`
+
+# BIDS: source, rawdata, derivatives
+If you are unclear how you can organize your BIDS dataset (named `rawdata`) in relation the data that it was built from (named `sourcedata`) and in relation to the preprocessed that came from it (named `derivatives`) maybe the example figure below can help.
+
+![BIDS rawdata, sourcedata, derivatives](https://user-images.githubusercontent.com/6961185/47993749-9a484300-e0f0-11e8-8385-924e06b97e96.png)
 
 ## Wrapping up
 Note that this is only a single example. For a much more complete list of BIDS example
