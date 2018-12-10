@@ -105,7 +105,7 @@ per data modality. We'll include a number of different modalities to describe
 their associated metadata below, though most likely you won't have all of these for a
 single subject (if you do, please make sure to open-source your data ;-) ).
 
-**NOTE: all run- and echo- labels must only contain integers**
+**NOTE** all `run-` and `echo-` labels must only contain integers
 
 Here's a list of these folders:
 
@@ -143,16 +143,16 @@ Here's a list of these folders:
       * `sub-<>_ses-<>_acq-<>_headshape.extension`
 * **ieeg**: intracranial EEG data (`myProject/sub-01/ses-01/ieeg/`)
    * Data:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_proc-<>_ieeg.extension`
+      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_ieeg.extension`
    * Metadata:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_proc-<>_ieeg.json`
+      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_ieeg.json`
    * Channel information:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<> _proc-<>_channels.tsv`
+      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_channels.tsv`
    * Events:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<> _proc-<>_events.tsv`
+      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_events.tsv`
    * Electrode locations:
       * `sub-<>_ses-<>_acq-<>_electrodes.tsv`         _electrode xyz coordinates_
-      * `sub-<>_ses-<>_acq-<>_coordframe.json`        _coordinate metadata_      
+      * `sub-<>_ses-<>_acq-<>_coordsystem.json`        _coordinate metadata_      
       * `sub-<>_ses-<>_acq-<>_photo.jpg`              _operative photo_
 * **dwi**: Diffusion Imaging Data (`myProject/sub-01/ses-01/dwi/`)
    * Data:  
