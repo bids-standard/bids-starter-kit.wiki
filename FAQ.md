@@ -46,4 +46,7 @@ However, some manufacturers use special referencing schemes such as the combinat
 
 For a formatted example on how to deal with this in the BIDS context, please see this [template](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/eeg/sub-01_ses-01_task-ReferenceExample_eeg.json).
 
+### How to specify the micro sign in Matlab?
+
+The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
 
