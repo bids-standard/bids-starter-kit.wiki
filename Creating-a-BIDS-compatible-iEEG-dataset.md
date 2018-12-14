@@ -59,6 +59,24 @@ In iEEG recordings, each channel in the amplifier is sampled from a specific ele
 
 ### Step 5. Add optional metadata. 
 There are several optional data types that can be stored in BIDS. The way in which events, stimuli, continuous physiology data, and participant information are stored is the same as for BIDS MRI data. These optional metadata are stored within TSV and JSON files as well as any task-specific stimulation files (e.g., photos or sounds that were presented to the subject during the task, or videos of the subject and experimental setup).
+```
+iEEGProject
+├── dataset_description.json
+├── participants.tsv
+├── README
+├── CHANGES
+├── sub-01
+│   ├── stimuli
+│   │   └── PresentedPhoto1.png
+│   │   └── PresentedSound1.wav
+│   └── ieeg
+│       ├── sub-01_photo.jpg
+│       ├── sub-01_task-visualtask_run-01_physio.tsv.gz
+│       ├── sub-01_task-visualtask_run-01_physio.json
+│       ├── sub-01_task-visualtask_run-01_stim.tsv.gz
+│       ├── sub-01_task-visualtask_run-01_stim.json
+...
+```
 
 ### Step 6. Validate the iEEG-BIDS data. 
 In order to verify that a dataset adheres to the BIDS specification, we need to validate the structure, naming conventions, and information inside the dataset. The [BIDS validator](https://github.com/bids-standard/bids-validator) is a web- and command line-based tool that can validate whether a dataset is BIDS compliant. As a part of the iEEG extension to the BIDS specification, this validator has been updated to check for new conventions related to iEEG data. 
