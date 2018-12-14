@@ -58,7 +58,7 @@ In iEEG recordings, each channel in the amplifier is sampled from a specific ele
 * ```_coordsystem.json```: Download a template in the bids-starter-kit [here](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/ieeg/sub-01_ses-01_coordsystem.json) or find the Matlab script to more automatically populate the required fields [here](https://github.com/bids-standard/bids-starter-kit/blob/master/matlabCode/createBIDS_ieeg_coordsystem_json.m).
 
 ### Step 5. Add optional metadata. 
-There are several optional data types that can be stored in BIDS. The way in which events, stimuli, continuous physiology data, and participant information are stored is the same as for BIDS MRI data. These optional metadata are stored within TSV and JSON files as well as any task-specific stimulation files (e.g., photos or sounds that were presented to the subject during the task, or videos of the subject and experimental setup).
+There are several optional data types that can be stored in BIDS. The way in which events, stimuli, continuous physiology data, and participant information are stored is the same as for BIDS MRI data. These optional metadata are stored within TSV and JSON files as well as any task-specific stimulation files (e.g., photos or sounds that were presented to the subject during the task, or videos of the subject and experimental setup). Some examples are shown here:
 ```
 iEEGProject
 ├── dataset_description.json
