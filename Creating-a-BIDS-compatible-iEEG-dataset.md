@@ -5,8 +5,20 @@ Here, we briefly describe the first steps in creating an iEEG dataset in BIDS fo
 4. add electrode-specific information needed for localization
 
 ### Step 1: Folder structure. 
-At the highest level, BIDS is a specification for how to structure your files in folders, and how to name files such that one can easily infer their contents. Thus, the first step is to create the proper folder/file hierarchies. For example, the top level of a BIDS folder must contain a dataset_description.json file, a README, and a CHANGES file. In addition, there are a set of sub-folders, one per subject, that contain all data from a given subject. These must be named according to the convention “sub-<label>”. Within these folders there is an optional “session” folder (called “ses-<label>”) and finally a collection of “acquisition folders” that correspond to datasets from different modalities (such as functional imaging, EEG, and iEEG data) that corresponds to this dataset. In our example, there is a folder called “ieeg” that stores all iEEG data for the subject.
-
+At the highest level, BIDS is a specification for how to structure your files in folders, and how to name files such that one can easily infer their contents. Thus, the first step is to create the proper folder/file hierarchies, which looks like this:
+```
+project/
+└── subject
+    └── session
+        └── acquisition
+```
+The top level (project) of a BIDS folder must contain a dataset_description.json file, a README, and a CHANGES file. In addition, there are a set of sub-folders, one per subject, that contain all data from a given subject. These must be named according to the convention “sub-<label>”. Within these folders there is an optional “session” folder (called “ses-<label>”) and finally a collection of “acquisition folders” that correspond to datasets from different modalities (such as functional imaging, EEG, and iEEG data) that corresponds to this dataset. In our example, there is a folder called “ieeg” that stores all iEEG data for the subject, for example:
+```
+myProject/
+└── sub-01
+    └── ses-01
+        └── ieeg
+```
 ### Step 2. Add raw iEEG data. 
 Once a folder hierarchy is defined, the folders can be populated with the correct files. Here we focus on the files relevant for iEEG data. Within the “ieeg” folder, we first copy the raw iEEG data and renamed such that they adhere to the BIDS file naming scheme (e.g. “sub-<subjectname>_ses-<sessionname>_task-<taskname>_run-<runnumber>_ieeg.<extension>”). These data are unprocessed and can have one of several file formats  (e.g., BrainVision and EDF formats are supported, NWB, EEGLab and MEF3 formats are allowed). 
 
