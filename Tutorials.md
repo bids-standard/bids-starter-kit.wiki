@@ -13,7 +13,7 @@
 
 <br>
 
-### [How to create an iEEG-BIDS dataset] (https://github.com/bids-standard/bids-starter-kit/wiki/Creating-a-BIDS-compatible-iEEG-dataset)
+### [How to create an iEEG-BIDS dataset](https://github.com/bids-standard/bids-starter-kit/wiki/Creating-a-BIDS-compatible-iEEG-dataset)
 
 ## Video tutorials
 
