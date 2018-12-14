@@ -14,18 +14,43 @@ project/
 ```
 The top level (project) of a BIDS folder must contain a dataset_description.json file, a README, and a CHANGES file. In addition, there are a set of sub-folders, one per subject, that contain all data from a given subject. These must be named according to the convention “sub-<label>”. Within these folders there is an optional “session” folder (called “ses-<label>”) and finally a collection of “acquisition folders” that correspond to datasets from different modalities (such as functional imaging, EEG, and iEEG data) that corresponds to this dataset. In our example, there is a folder called “ieeg” that stores all iEEG data for the subject, for example:
 ```
-myProject/
-└── sub-01
-    └── ses-01
-        └── ieeg
+iEEGProject
+├── dataset_description.json
+├── participants.tsv
+├── README
+├── CHANGES
+├── sub-01
+│   ├── anat
+│   │   └── sub-01_T1w.nii.gz
+│   └── ieeg
+│       ├── sub-01_task-visualtask_run-01_ieeg.edf
+│       ├── sub-01_task-visualtask_run-01_ieeg.json
+│       ├── sub-01_task-visualtask_run-01_channels.tsv
+│       ├── sub-01_task-visualtask_run-01_events.tsv
+│       ├── sub-01_electrodes.tsv
+│       └── sub-01_coordsystem.tsv
+├── sub-02
+│   ├── anat
+│   │   └── sub-02_T1w.nii.gz
+│   └── ieeg
+│       ├── sub-02_task-visualtask_run-01_ieeg.edf
+│       ├── sub-02_task-visualtask_run-01_ieeg.json
+│       ├── sub-02_task-visualtask_run-01_channels.tsv
+│       ├── sub-02_task-visualtask_run-01_events.tsv
+│       ├── sub-02_electrodes.tsv
+│       └── sub-02_cooordsystem.tsv
+...
+└── visualtask_ieeg.json
 ```
+
 ### Step 2. Add raw iEEG data. 
-Once a folder hierarchy is defined, the folders can be populated with the correct files. Here we focus on the files relevant for iEEG data. Within the “ieeg” folder, we first copy the raw iEEG data and renamed such that they adhere to the BIDS file naming scheme (e.g. “sub-<subjectname>_ses-<sessionname>_task-<taskname>_run-<runnumber>_ieeg.<extension>”). These data are unprocessed and can have one of several file formats  (e.g., BrainVision and EDF formats are supported, NWB, EEGLab and MEF3 formats are allowed). 
+Once a folder hierarchy is defined, the folders can be populated with the correct files. Here we focus on the files relevant for iEEG data. Within the “ieeg” folder, we first copy the raw iEEG data and renamed such that they adhere to the BIDS file naming scheme (e.g. “sub-<subjectlabel>_ses-<sessionlabel>_task-<tasklabel>_run-<runlabel>_ieeg.<extension>”). These data are unprocessed and can have one of several file formats  (e.g., BrainVision and EDF formats are supported, NWB, EEGLab and MEF3 formats are allowed). 
 
 ### Step 3. Add iEEG amplifier metadata. 
-BIDS datasets should specify all of the metadata needed to analyze and understand a dataset, and these are all contained within text-based JavaScript Object Notation (JSON, field-value) and Tab Separated Value (TSV) metadata files. The iEEG amplifier metadata are stored for each run in a JSON file with the same name structure as the raw data (<raw-data-filename>_ieeg.json) and a TSV file with amplifier metadata (<raw-data-filename>_channels.tsv). 
-* <raw-data-filename>_ieeg.json: contains the metadata that are the same for all the data in this run, such as the task name and description, the amplifier brand, and where the experiments were performed. 
+BIDS datasets should specify all of the metadata needed to analyze and understand a dataset, and these are all contained within text-based JavaScript Object Notation (JSON, field-value) and Tab Separated Value (TSV) metadata files. The iEEG amplifier metadata are stored for each run in a JSON file with the same name structure as the raw data (<raw-data-filename>_ieeg.json) and a TSV file with amplifier metadata (<raw-data-filename>_channels.tsv).
+* <raw-data-filename>_ieeg.json: contains the metadata that are the same for all the data in this run, such as the task name and description, the amplifier brand, and where the experiments were performed.
 * <raw-data-filename>_channels.tsv: The TSV file contains all the settings that differ between iEEG channels such as the units and type of channel (ECOG, SEEG, ECG, EMG, EOG etc).
+Download a template for the _ieeg.json file [here](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/ieeg/sub-01_ses-01_task-LongExample_run-01_ieeg.json)
 
 ### Step 4. Add electrode-specific metadata. 
 In iEEG recordings, each channel in the amplifier is sampled from a specific electrode implanted in the brain. The metadata on the type of electrodes and their coordinates is stored in a TSV file with a row for each metallic electrode contact (_electrodes.tsv). The names of each electrode are used in the amplifier metadata to specify the recorded channel and reference to link these two files. In order to interpret the position of each electrode, the coordinate system is defined in a JSON file (_coordsystem.json). The _coordsystem.json file specifies a reference image file, which can be an MRI, surface rendering, standard space (e.g., MNI) or operative photo, such that electrode positions can be displayed. In addition, any raw data collected for the purpose of localizing electrodes is stored in a corresponding anatomy folder (called “anat”) that lives at the same folder level as the “ieeg” folder. This can contain files like structural volume data or electrode placement photos.
