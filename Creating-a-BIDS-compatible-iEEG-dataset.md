@@ -1,0 +1,1 @@
+This is a brief description of how you create a BIDS compatible iEEG dataset
