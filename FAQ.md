@@ -35,6 +35,7 @@ If you want to share your BIDS data set, chances are that you will have to anony
   - [Pydeface](https://github.com/poldracklab/pydeface)
   - [MRI deface](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_deface)
   - [Quickshear](https://github.com/nipy/quickshear)
+
 Otherwise you can also use:
 - [Fieldtrip](http://www.fieldtriptoolbox.org/faq/how_can_i_anonymize_an_anatomical_mri/) under matlab can do it.
 - SPM8 and SPM12: when in the batch editor fo to --> SPM menu --> Util --> De-face 
