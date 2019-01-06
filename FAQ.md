@@ -9,6 +9,8 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
 * [General questions](#general-questions)
     * [What is a `json` file?](#what-is-a-json-file)
     * [What does [this word] mean?](#what-does-this-word-mean)
+* [MRI specific questions](#mri-specific-questions)
+    * [How can I anonymise the structural image of my data set? What defacing tools can I use?](#what-defacing-tools-can-i-use)
 * [EEG specific questions](#eeg-specific-questions)
     * [How to format Hardware and Software filter fields in a .json?](#how-to-format-hardware-and-software-filter-fields-in-a-json)
     * [How to specify EEGReference and EEGGround for Biosemi referencing scheme?](#how-to-specify-eegreference-and-eegground-for-biosemi-referencing-scheme)
@@ -23,6 +25,19 @@ You can find more information about `json` (and `tsv`) files in the [Metadata-fi
 ### What does [this word] mean?
 
 We're building a glossary to de-jargonise some of the terms you need to know to work with data in BIDS format. Check it out at [https://github.com/bids-standard/bids-starter-kit/wiki/Glossary](https://github.com/bids-standard/bids-starter-kit/wiki/Glossary).
+
+# MRI specific questions
+
+### What defacing tools can I use?
+
+If you want to share your BIDS data set, chances are that you will have to anonymise it and therefore prevent identification of the participants from their anatomical scans. You will need to de-identification (or deface) the anatomical images. There are several options to do that
+- If you already have a valid BIDS data set you can simply use the [BIDSonym BIDS app](https://github.com/PeerHerholz/BIDSonym) on it. To do that it relies on several tools that you can also use before you have finalized your BIDS data set 
+  - [Pydeface](https://github.com/poldracklab/pydeface)
+  - [MRI deface](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_deface)
+  - [Quickshear](https://github.com/nipy/quickshear)
+Otherwise you can also use:
+- [Fieldtrip](http://www.fieldtriptoolbox.org/faq/how_can_i_anonymize_an_anatomical_mri/) under matlab can do it.
+- SPM8 and SPM12: when in the batch editor fo to --> SPM menu --> Util --> De-face 
 
 # EEG specific questions
 
