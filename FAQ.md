@@ -26,6 +26,11 @@ You can find more information about `json` (and `tsv`) files in the [Metadata-fi
 
 We're building a glossary to de-jargonise some of the terms you need to know to work with data in BIDS format. Check it out at [https://github.com/bids-standard/bids-starter-kit/wiki/Glossary](https://github.com/bids-standard/bids-starter-kit/wiki/Glossary).
 
+### How to specify the micro sign in Matlab?
+
+The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
+
+
 # MRI specific questions
 
 ### What defacing tools can I use?
@@ -61,8 +66,4 @@ Reference and ground electrodes for EEG data can usually be specified using the 
 However, some manufacturers use special referencing schemes such as the combination of a "Common Mode Sense" (CMS) and a "Driven Right Leg" (DRL) electrode. This is the case for Biosemi, as further documented on [their website](https://www.biosemi.com/faq/cms&drl.htm).
 
 For a formatted example on how to deal with this in the BIDS context, please see this [template](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/eeg/sub-01_ses-01_task-ReferenceExample_eeg.json).
-
-### How to specify the micro sign in Matlab?
-
-The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
 
