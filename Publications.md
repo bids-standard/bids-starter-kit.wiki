@@ -4,7 +4,7 @@
 
 <br>
 
- >Gilmore, R. O., Kennedy, J. L., & Adolph, K. E. (2018). Practical Solutions for Sharing Data and Materials From Psychological Research. SAGE Journals, 1(1), 121-130. [10.1177%2F2515245917746500](https://doi.org/10.1177%2F2515245917746500)
+ >Gilmore, R. O., Kennedy, J. L., & Adolph, K. E. (2018). Practical Solutions for Sharing Data and Materials From Psychological Research. SAGE Journals, 1(1), 121-130. [10.1177/2515245917746500](https://doi.org/10.1177/2515245917746500)
 
 ## 2017
 
