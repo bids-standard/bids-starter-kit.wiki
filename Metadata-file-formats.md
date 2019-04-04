@@ -12,13 +12,21 @@ common ways to read / write these files.
 ## Online
 To read/write JSON online, we recommend the following website:
 
-http://jsoneditoronline.org/
+[http://jsoneditoronline.org/](http://jsoneditoronline.org/)
 
-## Matlab
-There are many toolboxes in Matlab for reading / writing JSON files. One
-example is:
 
-https://github.com/gllmflndn/JSONio
+## Matlab / Octave
+There are many toolboxes in Matlab for reading / writing JSON files. 
+
+Since MATLAB R2016b, you can use the built-in functions `jsonencode` (to write) and `jsondecode` (to read) JSON files. Hopefully they should be available in Octave 6.1 next year.
+
+The [JSONio library](https://github.com/gllmflndn/JSONio) will allow you to read and write JSON files with matlab and octave (see examples below to use `jsonwrite` and `jsonread`).
+
+SPM12 uses the JSONio library by calling `spm_jsonwrite` and `spm_jsonread` and it has [other interesting functions to help you with BIDS](https://en.wikibooks.org/wiki/SPM/BIDS).
+
+[bids-matlab](https://github.com/bids-standard/bids-matlab) has 2 functions (`bids.util.jsonencode` and `bids.util.decode`) that act as wrappers and will use whatever implementation (SPM, JSONio, MATLAB) is available.
+
+The examples below are for the [JSONio library](https://github.com/gllmflndn/JSONio):
 
 ### Reading a `.json` file
 ```matlab
