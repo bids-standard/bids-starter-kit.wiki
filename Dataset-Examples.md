@@ -7,7 +7,7 @@ Here are some links to BIDS compliant data. Sourcedata (pre-BIDS) are sometimes 
 * rawdata: [ds001_BIDS](https://drive.google.com/drive/folders/1A3TbarHbtXqx7FfW0UbWWuY1GflF3630)
 
 **BIDS examples with empty raw data files**
-* rawdata: [BIDS examples](https://github.com/bids-standard/bids-examples)
+* Many MRI, fMRI, MEG, EEG and iEEG examples can be found [here](https://github.com/bids-standard/bids-examples)
 
 **Mother of unification studies**
 * a 204-subject multimodal (MEG, MRI, fMRI) [dataset](http://hdl.handle.net/11633/di.dccn.DSC_3011020.09_236) to study language processing
