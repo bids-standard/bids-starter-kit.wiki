@@ -8,7 +8,7 @@ Please note that the web app is entirely browser(not server) based. As such, the
 
 ## How to use
 
-1) The BIDS Validator can be found at http://bids-standard.github.io/bids-validator/#
+1) The BIDS Validator can be found at http://bids-standard.github.io/bids-validator/. It requires that you use the Chrome or Firefox browser, since those are the only ones in which you can select a whole folder rather than individual files. 
 
 ![home](https://i.imgur.com/YD38eTE.png)
 
