@@ -30,6 +30,8 @@ We aren't covering all words associated with brain imaging (that might be rather
   * http://bids.neuroimaging.io
 
 #### C
+* **channel**: the combination of the differential amplifier and the analog-to-digital converter that results in the potential different (for EEG and iEEG) or magnetic field or gradient (for MEG) to end up on disk. This should not be confused with **electrode** (see below).
+ 
 * **container**: A container is a file which packages all the software and instructions required to perform a series of tasks. 
 
 #### D
@@ -37,6 +39,8 @@ We aren't covering all words associated with brain imaging (that might be rather
 * **dataset**: a collection of data that can include many subjects or sessions
 
 #### E
+* **electrode**: the small metal disk that is in contact with the scalp (EEG) or directly touching the brain (iEEG). This should not be confused with the EEG or iEGG **channel** (see above).
+
 * **extensions**: branches of BIDS that are for specific types of data (i.e. PET)
 
 #### F
@@ -60,13 +64,12 @@ We aren't covering all words associated with brain imaging (that might be rather
 * **library**: 
 
 #### M
-* **metadata**: Supporting data that describes your main data (i.e. data about data). For example if your main data is an MRI image your metadata might be information about the date and time of imaging, the image type, the machine serial number etc.
-  * An example: "Scan Date" would be metadata that describes your actual data (Neuroimaging scans) 
+* **metadata**: Supporting data that describes your main data (i.e. data about data). For example if your main data is an MRI image your metadata might be information about the date and time of imaging, the image type, the machine serial number etc. An example: "Scan Date" would be metadata that describes the date at which you acquired the actual data. 
 
 #### N
 
 #### O
-* **open science**: Scientific research and data that is free and available for everyone to use
+* **open science**: Scientific research and data that is free and available for everyone to benefit from.
 
 #### P
 * **parameter**: generally speaking, a parameter is numerical variable that we (scientists, computer programs, etc) are able to manipulate in order to change outcomes.
@@ -79,9 +82,9 @@ We aren't covering all words associated with brain imaging (that might be rather
 #### S
 * **subject**: a person / animal / object participating in a study
 
-* **session**: 
+* **session**: an uninterrupted period that a subject is in a specific lab. This often corresponds to a lab visit. See also this [definition](https://bids-specification.readthedocs.io/en/stable/02-common-principles.html#definitions).
 
-* **sequence**: 
+* **sequence**: a combination of settings on the MR scanner that determine the way the MR data is acquired. This includes the TE, TR, FOV, in-plane resolution, slice spacing, etc.
 
 * **sidecar** (as in json sidecar): A json file associated to a nii file (usually by having the same name preceding the [file extension](#f)). Together these make up an acquisition; the nii file contains the image and the json contains various [metadata](#m).
 
@@ -93,7 +96,6 @@ We aren't covering all words associated with brain imaging (that might be rather
 
 #### V
 
-
 #### W
 
 #### X
@@ -101,3 +103,4 @@ We aren't covering all words associated with brain imaging (that might be rather
 #### Y
 
 #### Z
+
