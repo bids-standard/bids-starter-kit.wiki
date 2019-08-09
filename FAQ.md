@@ -9,6 +9,7 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
 * [General questions](#general-questions)
     * [What is a `json` file?](#what-is-a-json-file)
     * [What does [this word] mean?](#what-does-this-word-mean)
+    * [How to specify the micro sign in Matlab?](#how-to-specify-the-micro-sign-in-matlab)
 * [MRI specific questions](#mri-specific-questions)
     * [How can I anonymise the structural image of my data set? What defacing tools can I use?](#what-defacing-tools-can-i-use)
 * [EEG specific questions](#eeg-specific-questions)
