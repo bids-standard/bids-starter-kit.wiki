@@ -16,6 +16,10 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
     * [How to format Hardware and Software filter fields in a .json?](#how-to-format-hardware-and-software-filter-fields-in-a-json)
     * [How to specify EEGReference and EEGGround for Biosemi referencing scheme?](#how-to-specify-eegreference-and-eegground-for-biosemi-referencing-scheme)
 
+* [BIDS and NWB](#BIDS-NWB)
+    * [Are BIDS and NWB compatible?](#are-bids-and-nwb-compatible)
+    * [How to combine BIDS and NWB?](#how-to-combine-bids-and-nwb)
+
 ----------------------------------------------------------------------------------------------------------------
 # General questions
 
@@ -67,4 +71,18 @@ Reference and ground electrodes for EEG data can usually be specified using the 
 However, some manufacturers use special referencing schemes such as the combination of a "Common Mode Sense" (CMS) and a "Driven Right Leg" (DRL) electrode. This is the case for Biosemi, as further documented on [their website](https://www.biosemi.com/faq/cms&drl.htm).
 
 For a formatted example on how to deal with this in the BIDS context, please see this [template](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/eeg/sub-01_ses-01_task-ReferenceExample_eeg.json).
+
+
+# BIDS and NWB
+
+### Are BIDS and NWB compatible?
+
+Yes, BIDS and NWB are compatible. 
+
+### How to combine BIDS and NWB?
+
+An NWB data file is an allowed format in the iEEG-BIDS data structure. This means that one subject (AAA) with a session (BBB) can have a BIDS folder with raw iEEG data in NWB format:
+/sub-AAA/ses-BBB/ieeg/sub-AAA_ses-BBB_task-rest_ieeg.nwb
+The same subject can have fMRI data can have another session (CCC) with a BIDS folder with raw fMRI data: 
+/sub-AAA/ses-BBB/func/sub-AAA_ses-BBB_task-rest_bold.nii.gz
 
