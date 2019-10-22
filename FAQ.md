@@ -82,7 +82,10 @@ Yes, BIDS and NWB are compatible.
 ### How to combine BIDS and NWB?
 
 An NWB data file is an allowed format in the iEEG-BIDS data structure. This means that one subject (AAA) with a session (BBB) can have a BIDS folder with raw iEEG data in NWB format:
+
 /sub-AAA/ses-BBB/ieeg/sub-AAA_ses-BBB_task-rest_ieeg.nwb
+
 The same subject can have fMRI data can have another session (CCC) with a BIDS folder with raw fMRI data: 
+
 /sub-AAA/ses-BBB/func/sub-AAA_ses-BBB_task-rest_bold.nii.gz
 
