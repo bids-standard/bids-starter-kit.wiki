@@ -85,7 +85,7 @@ An NWB data file is an allowed format in the iEEG-BIDS data structure. This mean
 
 /sub-AAA/ses-BBB/ieeg/sub-AAA_ses-BBB_task-rest_ieeg.nwb
 
-The same subject can have fMRI data can have another session (CCC) with a BIDS folder with raw fMRI data: 
+The same subject can have another session (CCC) with raw fMRI data in BIDS: 
 
-/sub-AAA/ses-BBB/func/sub-AAA_ses-BBB_task-rest_bold.nii.gz
+/sub-AAA/ses-CCC/func/sub-AAA_ses-CCC_task-rest_bold.nii.gz
 
