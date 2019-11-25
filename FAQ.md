@@ -15,6 +15,7 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
 * [EEG specific questions](#eeg-specific-questions)
     * [How to format Hardware and Software filter fields in a .json?](#how-to-format-hardware-and-software-filter-fields-in-a-json)
     * [How to specify EEGReference and EEGGround for Biosemi referencing scheme?](#how-to-specify-eegreference-and-eegground-for-biosemi-referencing-scheme)
+    * [How to specify units in microVolt?](#how-to-specify-units-in-microVolt)
 
 * [BIDS and NWB](#BIDS-NWB)
     * [Are BIDS and NWB compatible?](#are-bids-and-nwb-compatible)
@@ -72,6 +73,8 @@ However, some manufacturers use special referencing schemes such as the combinat
 
 For a formatted example on how to deal with this in the BIDS context, please see this [template](https://github.com/bids-standard/bids-starter-kit/blob/master/templates/sub-01/ses-01/eeg/sub-01_ses-01_task-ReferenceExample_eeg.json).
 
+### How to specify units in microVolt?
+BIDS requires physical units to be specified according to the SI unit symbol and possibly prefix symbol (e.g., mV, μV for milliVolt and microVolt). In Matlab use `native2unicode(181,'latin1')` to get the correct symbol for micro.
 
 # BIDS and NWB
 
