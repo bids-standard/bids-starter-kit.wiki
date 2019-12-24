@@ -88,6 +88,8 @@ We aren't covering all words associated with brain imaging (that might be rather
 
 * **sidecar** (as in json sidecar): A json file associated to a nii file (usually by having the same name preceding the [file extension](#f)). Together these make up an acquisition; the nii file contains the image and the json contains various [metadata](#m).
 
+* **sourcedata**: raw data (or metadata) in its original format prior to conversion to BIDS, e.g. images in DICOM format, EEG data in a proprietary format or presentation log files.
+
 #### T
 * **tsv**: tsv stands for **t**ab **s**eparated **v**alues. A .tsv file contains a table (like a simple excel spreadsheet) containing text. Table values are separated by tabs.
   * You can find more information about `tsv` files in the [Metadata file formats](https://github.com/bids-standard/bids-starter-kit/wiki/Metadata-file-formats) wiki page.
