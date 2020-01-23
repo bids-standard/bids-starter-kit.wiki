@@ -14,7 +14,7 @@ There are four main levels of the folder hierarchy, these are:
 project/
 └── subject
     └── session
-        └── acquisition
+        └── datatype
 ```
 With the exception of the top-level `project` folder, all sub-folders have a specific structure to their name (described below). Here's an example of how this hierarchy looks:
 
@@ -40,13 +40,12 @@ Represents a recording session. You might have multiple sessions per subject if 
 from them on different days. If there is only a single session per subject, this level of the hierarchy
 may be omitted.
 
-## acquisition
-Represents different types of data. Here's an incomplete list of some acquisition types:
+## datatype
+Represents different types of data. Must be one of:
 
-* 'anat', 'fmri', 'dwi', 'meg', 'ieeg', 'eeg', 'derivatives', '...'
+* 'func', 'dwi', 'fmap', 'anat', 'meg', 'eeg', 'ieeg', 'beh'
 
-The name for the acquisition depends on the recording modality. See the BIDS specifications for a list
-of possible acquisition names.
+The name for the datatype depends on the recording modality.
 
 # BIDS folder example 
 Below is the folder hierarchy for one of the [BIDS example datasets](https://github.com/INCF/BIDS-examples).
@@ -98,9 +97,9 @@ First we'll create the folder hierarchy to be used in this format.
 Next we'll add the folder hierarchy for one subject:
 * Create the `<Project>/<Subject>/<Session>/` folder (`myProject/sub-01/ses-01/`)
 
-## Populate the acquisition folder
+## Populate the datatype folder
 
-Next we'll populate the first subject's folder with acquisition folders. We'll have one
+Next we'll populate the first subject's folder with datatype folders. We'll have one
 per data modality. We'll include a number of different modalities to describe
 their associated metadata below, though most likely you won't have all of these for a
 single subject (if you do, please make sure to open-source your data ;-) ).
