@@ -122,10 +122,10 @@ Here's a list of these folders:
       * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_events.tsv`
 * **fmap**: Fieldmap MRI data (`myProject/sub-01/ses-01/fmap/`)
    * Data:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_phasediff.nii.gz`
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_magnitude.nii.gz`
+      * `sub-<>_ses-<>_acq-<>_run-<>_phasediff.nii.gz`
+      * `sub-<>_ses-<>_acq-<>_run-<>_magnitude1.nii.gz`
    * Metadata:
-      * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_phasediff.json`
+      * `sub-<>_ses-<>_acq-<>_run-<>_phasediff.json`
 * **meg**: MEG data (`myProject/sub-01/ses-01/meg/`)
    * Data:
       * `sub-<>_ses-<>_task-<>_acq-<>_run-<>_proc-<>_meg.extension`
