@@ -25,7 +25,7 @@
 
 **[Publications](Publications)**
 
-**[Community Resources](community-resources)**
+**[Slideshows and talks about BIDS](community-resources)**
 *A collection of resources from the community including slideshows / presentations / graphics / etc*
 
 **[Useful Links](Useful-links)**
