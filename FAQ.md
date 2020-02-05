@@ -10,6 +10,8 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
     * [What is a `json` file?](#what-is-a-json-file)
     * [What does [this word] mean?](#what-does-this-word-mean)
     * [How to specify the micro sign in Matlab?](#how-to-specify-the-micro-sign-in-matlab)
+    * [Is your data type not covered in the current BIDS specification?](is-your-data-type-not-covered-in-the-current-BIDS-specification?)
+
 * [MRI specific questions](#mri-specific-questions)
     * [How can I anonymise the structural image of my data set? What defacing tools can I use?](#what-defacing-tools-can-i-use)
 * [EEG specific questions](#eeg-specific-questions)
@@ -36,6 +38,9 @@ We're building a glossary to de-jargonise some of the terms you need to know to 
 
 The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
 
+### Is your data type not covered in the current BIDS specification?
+
+BIDS extensions proposals (BEPs) aim to extend the BIDS specification to new data types. A list of extensions proposals can be found on the main BIDS webpage. Guidelines for contributing to these extensions or starting your own can be found in the BIDS Contributor Guide.
 
 # MRI specific questions
 
