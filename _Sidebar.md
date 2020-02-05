@@ -21,8 +21,6 @@
 **[BIDS Apps Help](BIDS-Apps-Help)**
 *Helpful links and a FAQ about BIDS Apps*
 
-**[BIDS Extensions](BIDS-Extentions)**
-
 **[Publications](Publications)**
 
 **[Slideshows and talks about BIDS](Slideshows-and-talks-about-BIDS)**
