@@ -10,7 +10,7 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
     * [What is a `json` file?](#what-is-a-json-file)
     * [What does [this word] mean?](#what-does-this-word-mean)
     * [How to specify the micro sign in Matlab?](#how-to-specify-the-micro-sign-in-matlab)
-    * [Is your data type not covered in the current BIDS specification?](#is-your-data-type-not-covered-in-the-current-bids-specification?)
+    * [Is your data type not covered in the current BIDS specification?](#is-your-data-type-not-covered-in-the-current-bids-specification)
 
 * [MRI specific questions](#mri-specific-questions)
     * [How can I anonymize the structural image of my data set? What defacing tools can I use?](#what-defacing-tools-can-i-use)
