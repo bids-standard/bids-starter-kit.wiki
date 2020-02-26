@@ -15,5 +15,6 @@
 * [Converting an example EEG dataset for sharing in BIDS](http://www.fieldtriptoolbox.org/example/bids_eeg/)
 * [Converting an EEG dataset from the University of Cambridge Repository to BIDS](http://www.fieldtriptoolbox.org/workshop/madrid2019/bids_sedation/)
 * [Converting a combined MEG/fMRI dataset for sharing in BIDS on the Donders Repository](http://www.fieldtriptoolbox.org/example/bids_mous/)
+* [Andy's Brain Book: BIDS Overview](https://andysbrainbook.readthedocs.io/en/latest/OpenScience/OS/BIDS_Overview.html)
 
 
