@@ -23,6 +23,10 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
     * [Are BIDS and NWB compatible?](#are-bids-and-nwb-compatible)
     * [How to combine BIDS and NWB?](#how-to-combine-bids-and-nwb)
 
+* [Phenotypes](#Phenotypes)
+    * [How to store subject phenotypes?](#how-to-store-subject-phenotypes)
+    * [Is there a standard for epilepsy phenotypes?](#is-there-a-standard-for-epilepsy-phenotypes)
+
 ----------------------------------------------------------------------------------------------------------------
 # General questions
 
@@ -96,4 +100,17 @@ An NWB data file is an allowed format in the iEEG-BIDS data structure. This mean
 The same subject can have another session (CCC) with raw fMRI data in BIDS: 
 
 /sub-AAA/ses-CCC/func/sub-AAA_ses-CCC_task-rest_bold.nii.gz
+
+# Phenotypes
+
+### How to store subject phenotypes?
+In the phenotype folder, according to the details provided for [phenotypes](https://bids-specification.readthedocs.io/en/stable/03-modality-agnostic-files.html#phenotypic-and-assessment-data):
+`bids-root/phenotype`
+
+### Is there a standard for epilepsy phenotypes?
+Yes, open this [epilepsyClassification2017](https://github.com/bids-standard/bids-starter-kit/blob/master/interactiveTreeVisualization/epilepsyClassification2017/tree.html) and follow the examples in the [phenotype templates](https://github.com/bids-standard/bids-starter-kit/tree/master/templates/phenotype).
+
+
+
+
 
