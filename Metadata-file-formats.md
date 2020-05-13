@@ -3,6 +3,7 @@ can work with them in, e.g., Python, Matlab, or R. This page covers common ways 
 these files in common languages for neuroscience analysis. More extensive example templates for creating these BIDS metadata files can be found in the [Matlab code templates](https://github.com/bids-standard/bids-starter-kit/tree/master/matlabCode) and [Python code templates](https://github.com/bids-standard/bids-starter-kit/tree/master/pythonCode)
 
 # JSON Files
+
 JSON files are text files that take the following structure:
 `{'key': 'value', 'key2': 'value2', 'key3': {'subkey1': 'subvalue1'}}`.
 
@@ -10,12 +11,14 @@ Note that they can be nested (curly brackets within curly brackets). Here are so
 common ways to read / write these files.
 
 ## Online
+
 To read/write JSON online, we recommend the following website:
 
 [http://jsoneditoronline.org/](http://jsoneditoronline.org/)
 
 
 ## Matlab / Octave
+
 There are many toolboxes in Matlab for reading / writing JSON files. 
 
 Since MATLAB R2016b, you can use the built-in functions `jsonencode` (to write) and `jsondecode` (to read) JSON files. Hopefully they should be available in Octave 6.1 next year.
@@ -29,11 +32,13 @@ SPM12 uses the JSONio library by calling `spm_jsonwrite` and `spm_jsonread` and 
 The examples below are for the [JSONio library](https://github.com/gllmflndn/JSONio):
 
 ### Reading a `.json` file
+
 ```matlab
     jsonread([filename])  
 ```
 
 ### Writing a `.json` file
+
 ```matlab
     root_dir = './';
     project = 'temp';
@@ -56,21 +61,27 @@ The examples below are for the [JSONio library](https://github.com/gllmflndn/JSO
     json_options.indent = '    '; % this makes the json look pretier when opened in a txt editor
     jsonwrite(loc_json_name,anat_json,json_options)
 ```
+
 ## Python
+
 In Python, JSON support is built into the core library, meaning you don't need to install anything
 to read/write JSON files. In addition, the structure of JSON is almost identical to that of
 Python dictionaries (assuming you are only storing text / numbers in the dictionary). To that
 extent.
 
 ### Reading a `.json` file
+
 ```python
+
 import json
 with open('myfile.json', 'r') as ff:
     data = json.load(ff)
 ```
 
 ### Writing a `.json` file
+
 ```python
+
 import json
 data = {'field1': 'value1', 'field2': 3, 'field3': 'field3'}
 with open('my_output_file.json', 'w') as ff:
@@ -78,22 +89,26 @@ with open('my_output_file.json', 'w') as ff:
 ```
 
 ## R
+
 There are several packages for reading and writing JSON files from R. In this example, we will be using jsonlite. Remember to install and call a package before using it.
 
 https://github.com/jeroen/jsonlite
 
 ### Installing required package
+
 ```R
     install.packages('jsonlite')
 ```
 
 ### Reading a `.json` file:
+
 ```R
     library(jsonlite)
     data = fromJSON('myfile.json', pretty=TRUE)
 ```
 
 ### Writing a `.json` file:
+
 ```R
     library(jsonlite)
     data = '{"field1": "value1", "field2": 3, "field3": "field3"}'
@@ -101,8 +116,8 @@ https://github.com/jeroen/jsonlite
 ```
 
 
-
 # TSV files
+
 A Tab-Separate Values (TSV) file is a text file where tab characters (`\t`) separate
 fields that are in the file. It is structured as a table, with each column representing
 a field of interest, and each row representing a single datapoint.
@@ -110,6 +125,7 @@ a field of interest, and each row representing a single datapoint.
 Below are ways to read / write TSV files in common languages.
 
 ## Matlab
+
 ### Reading a `.tsv` file:
 
 ```matlab
@@ -117,6 +133,8 @@ Below are ways to read / write TSV files in common languages.
 ```
 
 ### Writing a `.tsv` file: 
+
+#### Matlab
 ```
 root_dir = 'MyRootDir';
 bidsProject = 'temp';
@@ -129,6 +147,11 @@ sex = ['m';'f'];
 t = table(participant_id,age,sex);
 writetable(t,fullfile(root_dir,bidsProject,bids_particpants_name),'FileType','text','Delimiter','\t');
 ```
+
+#### Octave
+
+The `writetable` function is not implemented in older version of Octave (e.g 4.2.2) and the `table` function differs from its matlab counterpart.
+These are still in development for future [releases](https://github.com/apjanke/octave-tablicious) so some of the scripts provided in the BIDS starter-kit repository in the matlab code folder to create .tsv  might not work with octave because of that reason.
 
 ## Python
 In Python, the easiest way to work with TSV files is to use the Pandas library. This provides a high-level
