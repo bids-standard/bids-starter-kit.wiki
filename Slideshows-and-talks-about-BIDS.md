@@ -6,6 +6,15 @@
 
 ## Slideshows
 
+[The BIDS Ecosystem](https://effigies.github.io/bids-ecosystem/)
+> Neuro Data Science School (online) - C Markiewicz (2020)
+
+[BIDS Applications and Derivatives](https://effigies.github.io/bids-derivatives/)
+> BIDS Computational Models Workshop, Princeton USA - C Markiewicz (2019)
+
+[BIDS Apps Metadata](https://effigies.github.io/bids-metadata/)
+> Making Open Neuroscience Infrastructure Interoperable (MONII 2.0), Montreal CA - C Markiewicz (2019)
+
 [Brain Imaging Data Structure - Open Science Working Group](https://github.com/INCF/bids-starter-kit/files/2068336/Brain.Imaging.Data.Structure.-.OSWG.pptx)
 > Aston University, Birmingham England - A Shephard (2018)
 
