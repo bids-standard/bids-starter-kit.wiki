@@ -46,6 +46,8 @@ The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
 
 BIDS extensions proposals (BEPs) aim to extend the BIDS specification to new data types. A list of extensions proposals can be found on the main BIDS webpage. Guidelines for contributing to these extensions or starting your own can be found in the BIDS Contributor Guide.
 
+Another option is the [.bidsignore](https://github.com/bids-standard/bids-validator#bidsignore) file, which works just like gitignore. It allows you to list all the files (or directories, or wildcards) that are not BIDS compliant and should be ignored by the validator. Of course you should still try to adhere to upcoming BEPs and the general BIDS philosophy for file names and metadata where possible, but this should gives a little extra flexibility. 
+
 # MRI specific questions
 
 ### What defacing tools can I use?
