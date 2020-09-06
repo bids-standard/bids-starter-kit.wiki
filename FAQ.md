@@ -11,6 +11,7 @@ Ideally the questions will link to an answer elsewhere in the repository to maxi
     * [What does [this word] mean?](#what-does-this-word-mean)
     * [How to specify the micro sign in Matlab?](#how-to-specify-the-micro-sign-in-matlab)
     * [Is your data type not covered in the current BIDS specification?](#is-your-data-type-not-covered-in-the-current-bids-specification)
+    * [Can I import an Excel file with participants information?](#how-to-import-excel-files)
 
 * [MRI specific questions](#mri-specific-questions)
     * [How can I anonymize the structural image of my data set? What defacing tools can I use?](#what-defacing-tools-can-i-use)
@@ -47,6 +48,11 @@ The symbol used to indicate µ has unicode U+00B5, which is in Matlab char(181).
 BIDS extensions proposals [(BEPs)](https://bids.neuroimaging.io/get_involved.html#extending-the-bids-specification) aim to extend the BIDS specification to new data types. A list of extensions proposals can be found [on the main BIDS webpage](https://bids.neuroimaging.io/) under [Get Involved](https://bids.neuroimaging.io/get_involved.html#extending-the-bids-specification). Guidelines for contributing to these extensions or starting your own can be found in the [BIDS Extension Proposals Guide](https://docs.google.com/document/d/1pWmEEY-1-WuwBPNy5tDAxVJYQ9Een4hZJM06tQZg8X4/edit).
 
 If only part of your data is covered under BIDS, an option to allow additional files currently not covered in BIDS to pass the validator is the [.bidsignore](https://github.com/bids-standard/bids-validator#bidsignore) file, which works just like [.gitignore](https://git-scm.com/docs/gitignore). It allows you to list all the files (or directories, with wildcards) that are not BIDS compliant and should be ignored by the validator. Of course you should still try to adhere to upcoming BEPs and the general BIDS philosophy for file names and metadata where possible, but this gives a little extra flexibility. 
+
+### How to import Excel files?
+
+See these bids tools to import and export a participants.tsv file: [bids-matlab-tools](https://github.com/sccn/bids-matlab-tools/blob/master/bids_spreadsheet2participants.m)
+ 
 
 # MRI specific questions
 
