@@ -95,6 +95,7 @@ We aren't covering all words associated with brain imaging (that might be rather
   * You can find more information about `tsv` files in the [Metadata file formats](https://github.com/bids-standard/bids-starter-kit/wiki/Metadata-file-formats) wiki page.
 
 #### U
+* **URI**: stands for **U**niform **R**esource **I**dentifier. It is a very general term to describe the "address" of an "object" on the web. A type of URI many of us are familiar with is an URL (Uniform Resource Locator) that points to a webpage, an image... Another very common type is a DOI (Digital Object Identifiers) that can be used to point to a scientific article, a data or code archive (for example on Zenodo, figshare...)
 
 #### V
 
