@@ -343,11 +343,3 @@ my_study/
     preprocessed/
     analysis/
 ```
-
-<-- If you are unclear how you can organize your BIDS dataset (named `rawdata`) in relation the data that it was built from (named `sourcedata`) and in relation to the preprocessed that came from it (named `derivatives`) maybe the example figure below can help.
-
-![BIDS rawdata, sourcedata, derivatives](https://user-images.githubusercontent.com/6961185/47993749-9a484300-e0f0-11e8-8385-924e06b97e96.png)
-
-## Wrapping up
-Note that this is only a single example. For a much more complete list of BIDS example
-data structures, see the [BIDS examples repository](https://github.com/INCF/BIDS-examples). -->
