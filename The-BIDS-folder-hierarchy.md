@@ -160,6 +160,12 @@ Here's a list of these folders:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.bvec`
    * Metadata:
       * `sub-< >_ses-< >_acq-< >_run-< >_dwi.json`
+* **pet** Positron Emission Tomography Data (`myProject/sub-01/pet/`)
+   * Data:
+     * `sub-< >_ses-< >_pet.json`
+     * `sub-< >_ses-< >_pet.nii.gz`
+     * `sub-< >_ses-< >_recording-< >_blood.json`
+     * `sub-< >_ses-< >_recording-< >_blood.tsv`
 
 # BIDS: source, rawdata, derivatives
 
