@@ -43,7 +43,7 @@ may be omitted.
 ## datatype
 Represents different types of data. Must be one of:
 
-* 'func', 'dwi', 'fmap', 'anat', 'meg', 'eeg', 'ieeg', 'beh'
+* 'func', 'dwi', 'fmap', 'anat', 'meg', 'eeg', 'ieeg', 'beh', 'pet'
 
 The name for the datatype depends on the recording modality.
 
