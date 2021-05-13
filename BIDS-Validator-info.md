@@ -116,7 +116,7 @@ bids-validator@1.7.1
 As stated with the browser version above, one may elect to ignore warnings, but the information provided via the validator should help to pinpoint where and how to resolve some of these warnings. When in doubt consult the [BIDS Spec](https://bids-specification.readthedocs.io/en/stable/)
 
 ```bash
-user@host:~/NIMH/bids-examples$ bids-validator sub001/
+user@host:~/bids-examples$ bids-validator sub001/
 bids-validator@1.7.1
 
 1: [WARN] Tabular file contains custom columns not described in a data dictionary (code: 82 - CUSTOM_COLUMN_WITHOUT_DESCRIPTION)
