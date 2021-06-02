@@ -692,7 +692,7 @@ That looks better, now that we've got our nifti's sorted let's do something abou
 files and our `*_blood.json` files.
 
 Here's are the contents of `sub01_7_PLASMA.txt`:
-![sub01_7_PLASMA.txt screenshot of excell](images/Plasmatxt.png)
+![sub01_7_PLASMA.txt screenshot of excell](https://i.imgur.com/xBgDZcI.png)
 
 Since our plasma data is available we need to indicate as such in our `*_blood.json` files so we do so now:
 
@@ -717,7 +717,7 @@ Since our plasma data is available we need to indicate as such in our `*_blood.j
 
 Additionally, we can open our `*_blood.tsv` and add the plasma series of data to it from our base text file:
 
-![screenshot of unconverted sub-01_ses-testscan_recording-Manual_blood.tsv](images/blood_plasma_unconverted_tsv.png)
+![screenshot of unconverted sub-01_ses-testscan_recording-Manual_blood.tsv](https://i.imgur.com/VdFqh6H.png)
 
 Whoops, these numbers aren't in SI units, so we quickly convert time from minutes to seconds and Microcurie to 
 Becquerel to conform  to the spec. Note: if you're wondering what method was used to determine what units these unlabeled columns
@@ -730,7 +730,7 @@ After a bit of conversion and the inclusion of the metabolite parent fraction (w
 [recommended](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/09-positron-emission-tomography.html#blood-recording-data)
 to be included):
 
-![screenshot of converted and minimally complete manual_blood.tsv](images/blood_plasma_tsv_complete.png)
+![screenshot of converted and minimally complete manual_blood.tsv](https://imgur.com/nWXcFsw)
 
 Now just repeat this process for each required field in the `*_blood.json` file and/or for each recommended field that
 you wish to include from your non-bids dataset into this bidsified one. The final results of our efforts leads us to having
