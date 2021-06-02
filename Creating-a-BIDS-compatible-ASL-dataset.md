@@ -1,0 +1,1 @@
+Information on how to create a BIDS compatible ASL dataset, including ASL-specific tips and tricks will be added here soon.
