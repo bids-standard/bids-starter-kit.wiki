@@ -186,8 +186,8 @@ machine:Projects user$
 
 That certainly looks less daunting, now let's change the filenames of the templates so that they make more
 sense for our data set (aka remove ShortExample from each filename). **Note:** if you have multiple PET image files you 
-can distinguish between them with the `ses-<label>` label. If there's a
-single pet scan you may omit the additional label from the filename. For more information on labeling see 
+can distinguish between them by creating a session folder with a unique name and then applying the `ses-<label>` label to each
+file therein. If there's a single pet scan you may omit the additional folder and corresponding label(s) from the filename. For more information on labeling see 
 [this link](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/09-positron-emission-tomography.html#pet-recording-data).
 
 
@@ -222,14 +222,15 @@ NewBidsDataSet/
 machine:Projects user$
 ```
 
-Ok great, but where do the imaging files go? And what format should they be in?
+Ok great, but where do the imaging files go? And what format should they be in? And there's at least 2 `.v` pet files shouldn't there be
+multiple sessions?
 
-Continue reading to find out.....
+Well yes, yes, and yes. but before we add more sessions/directories we're going to make sure we have images to place in them.
 
 
 ### Collecting and installing TPCCLIB
 
-Since our raw imaging files are in ECAT format, we'll be using the ecat2nii tool it the TPCCLIIB since
+Since our raw imaging files are in ECAT format, we'll be using the ecat2nii tool it the TPCCLIIB as
 it's very handy at converting PET ECAT images into the more bids friendly nifti format. If you're imaging
 files are in `.IMG` you can use **<\insert converter>\** or if they're in dicom dcm2niix is an excellent tool to 
 transform `.dcm` files into `.nii`
@@ -631,6 +632,7 @@ machine:NewBidsDataSet user$ mv sub-01/ses-01/ sub-01/ses-testscan/
 machine:NewBidsDataSet user$ cp -r sub-01/ses-testscan/ sub-01/ses-retestscan/
 machine:NewBidsDataSet user$ mv sub-01/sub01_7_anon.nii sub-01/ses-testscan/pet/sub-01_ses-testscan_pet.nii
 machine:NewBidsDataSet user$ mv sub-01/sub01_8_anon.nii sub-01/ses-retestscan/pet/sub-01_ses-retestscan_pet.nii
+# some additional bash later and ......
 machine:NewBidsDataSet user$ tree
 .
 ├── README
@@ -685,7 +687,6 @@ machine:NewBidsDataSet user$ tree
             ├── sub-01_ses-testscan_recording-Manual_blood.tsv
             └── sub-01_ses-testscan_run-testscan_pet.nii
 
-5 directories, 12 files
 ```
 
 That looks better, now that we've got our nifti's sorted let's do something about filling out our `*_blood.tsv`
@@ -833,14 +834,14 @@ bids-validator@1.7.2
 ```
 
 Good enough! But, in all seriousness the error messages and output from the bids-validator are **invaluable** during
-the conversion process. The error messages will guide you to the correct format do not fear them. Running the validator
+the conversion process. The error messages will guide you to the correct format; do not fear them. Running the validator
 during the conversion process will help to increase your familiarity with the specification and ensure that your data
 is properly formatted.
 
 
 ## Final thoughts
 
-If this seems like a daunting and tedious process then you are correct in your observation. PET is new to the bids 
+If this seems like a daunting and tedious process to you, then you are correct in your observation. PET is new to the bids 
 standard, but at this very moment there are people working on stream-lining data collection and conversion to help move
 PET into this standard. Heck, if you're reading this you've just become one of those people.
 
