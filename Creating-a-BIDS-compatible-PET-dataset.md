@@ -731,7 +731,7 @@ After a bit of conversion and the inclusion of the metabolite parent fraction (w
 [recommended](https://bids-specification.readthedocs.io/en/stable/04-modality-specific-files/09-positron-emission-tomography.html#blood-recording-data)
 to be included):
 
-![screenshot of converted and minimally complete manual_blood.tsv](https://imgur.com/nWXcFsw)
+![screenshot of converted and minimally complete manual_blood.tsv](https://i.imgur.com/nWXcFsw.png)
 
 Now just repeat this process for each required field in the `*_blood.json` file and/or for each recommended field that
 you wish to include from your non-bids dataset into this bidsified one. The final results of our efforts leads us to having
