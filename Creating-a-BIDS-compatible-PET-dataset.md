@@ -700,15 +700,19 @@ Since our plasma data is available we need to indicate as such in our `*_blood.j
 ```json
 {
     "PlasmaAvail": "true",
-    "MetaboliteAvail": "",
-    "WholeBloodAvail": "",
-    "DispersionCorrected": "",
-    "MetaboliteMethod": "",
-    "MetaboliteRecoveryCorrectionApplied": "",
+    "MetaboliteAvail": "true",
+    "WholeBloodAvail": "false",
+    "DispersionCorrected": "false",
+    "MetaboliteMethod": "HPLC",
+    "MetaboliteRecoveryCorrectionApplied": "false",
     "time": {
         "Description": "Time in relation to time zero defined by the _pet.json",
         "Units": "s"
     },
+    "plasma_radioactivity": {
+        "Description": "Radioactivity in plasma samples",
+        "Units": "Bq/mL"
+    }
     "metabolite_parent_fraction": {
         "Description": "Parent fraction of the radiotracer.",
         "Units": "unitless"
