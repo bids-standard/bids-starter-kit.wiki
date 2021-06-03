@@ -555,7 +555,7 @@ and while substituting the extention to `.json` instead of `.nii`.
         "none"
     ],
     "ReconMethodParameterValues": [
-        0,
+        350,
         650,
         3
     ],
