@@ -90,6 +90,8 @@ with open('my_output_file.json', 'w') as ff:
 
 ## R
 
+There is a new package to help intract with BIDS datasets: https://github.com/bbuchsbaum/bidser
+
 There are several packages for reading and writing JSON files from R. In this example, we will be using jsonlite. Remember to install and call a package before using it.
 
 https://github.com/jeroen/jsonlite
