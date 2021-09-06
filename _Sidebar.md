@@ -1,6 +1,6 @@
 **[Home](https://github.com/bids-standard/bids-starter-kit/wiki)**
 
-**[Frequently Asked Questions](https://github.com/bids-standard/bids-starter-kit/blob/master/FAQ.md)**
+**[Frequently Asked Questions](https://github.com/bids-standard/bids-starter-kit/blob/main/src/FAQ.md)**
 
 **[The BIDS Folder Hierarchy](The-BIDS-folder-hierarchy)**
 *A guide to the different files and how they are organized in the BIDS directory structure*
