@@ -8,25 +8,25 @@
 **[Metadata File Formats](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Metadata-file-formats.md)**
 *About JSON and TSV files and creating/reading them*
 
-**[Tutorials](Tutorials)**
+**[Tutorials](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Tutorials.md)**
 *Links to detailed tutorials to help you get started with BIDS*
 
-**[Dataset Examples](dataset-examples)**
+**[Dataset Examples](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Dataset-Examples.md)**
 *Links to BIDS compliant datasets with some sourcedata*
 
-**[BIDS Validator Info](bids-validator-info)**
+**[BIDS Validator Info](https://github.com/bids-standard/bids-starter-kit/blob/main/src/BIDS-Validator-info.md)**
 
-**[BIDS Apps Help](BIDS-Apps-Help)**
+**[BIDS Apps Help](https://github.com/bids-standard/bids-starter-kit/blob/main/src/BIDS-Apps-Help.md)**
 *Helpful links and a FAQ about BIDS Apps*
 
-**[Slideshows and talks about BIDS](Slideshows-and-talks-about-BIDS)**
+**[Slideshows and talks about BIDS](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Slideshows-and-talks-about-BIDS.md)**
 *A collection of resources from the community including slideshows / presentations / graphics / etc*
 
-**[Useful Links](Useful-links)**
+**[Useful Links](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Useful-Links.md)**
 *A collection of links to useful code / other repositories relevant to BIDS*
 
-**[Publications](Publications)**
+**[Publications](https://github.com/bids-standard/bids-starter-kit/blob/main/src/publications.md)**
 
-**[Glossary](Glossary)**
+**[Glossary](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Glossary.md)**
 
-**[Contact](Contact)**
+**[Contact](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Contact.md)**
