@@ -2,10 +2,10 @@
 
 **[Frequently Asked Questions](https://github.com/bids-standard/bids-starter-kit/blob/main/src/FAQ.md)**
 
-**[The BIDS Folder Hierarchy](The-BIDS-folder-hierarchy)**
+**[The BIDS Folder Hierarchy](https://github.com/bids-standard/bids-starter-kit/blob/main/src/The-BIDS-folder-hierarchy.md)**
 *A guide to the different files and how they are organized in the BIDS directory structure*
 
-**[Metadata File Formats](Metadata-file-formats)**
+**[Metadata File Formats](https://github.com/bids-standard/bids-starter-kit/blob/main/src/Metadata-file-formats.md)**
 *About JSON and TSV files and creating/reading them*
 
 **[Tutorials](Tutorials)**
